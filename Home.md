@@ -37,6 +37,7 @@ XWMS Online是一款完全免费的游戏联机平台、操作简单。可自定
 获取安装包进行安装时,安装路径不要设置在C盘,不然会出现没有权限问题无法操作配置文件,从而导致程序出现错误。
 安装路径不要出现中文、中文字符、空格等,防止一些配置文件无法调用。
 开发者推荐安装路径: D:\XOline
+![](https://ts1.cn.mm.bing.net/th/id/R-C.b302d3829ab29768a225067c4e681cee?rik=68BQxIlySq1xVg&riu=http%3a%2f%2fwtkoss.weituk.com%2fwp-content%2fuploads%2f2020%2f11%2f5fae492e25087.jpg&ehk=6GhJdft0GjiL%2fRLuAGy7CN85%2fHlShqaIVcD%2byVRY9HM%3d&risl=&pid=ImgRaw&r=0)
 
 
 
