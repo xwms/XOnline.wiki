@@ -6,16 +6,16 @@ XWMS Online是一款完全免费的游戏联机平台、操作简单。可自定
 
 ## 首先是创建连接:
 ### 在左侧的菜单栏里找到"创建"并点击,可以看到这个画面
-![](file:///C:/Users/Administrator/Desktop/1.png)
+![](http://a1.qpic.cn/psc?/V50Iq4Dh0q5FWa2Rq7410hJDNT03pBB9/ruAMsa53pVQWN7FLK88i5r47RrHrj*U6eHqxwgKW5JAUVkeBFkxsj1tUyOhX4lQR6WWjyrdaN4Ctz2vxEf5nOLPZDrSY8C8gD.ujFQNh.WI!/b&ek=1&kp=1&pt=0&bo=8wTJAgAAAAADR14!&tl=1&vuin=3188074406&tm=1657936800&dis_t=1657938119&dis_k=ba7f8324f4079702886e2a68b5e269d9&sce=60-1-1&rf=viewer_4)
 可以看到这里需要输入端口,这个端口就是游戏联机时的端口(比如:我的世界常见端口:25565,泰拉瑞亚:7777)输入端口后点击"创建"按钮或按下键盘上的Enter键即可创建连接。
 ### 那如何让别人看到自己创建的连接呢?
 还是那个页面,可以看到"公开连接"这四个字旁有个开关,当点击之后可以看到多出了"名称"和"描述"两个空,"名称"填的就是用户公开的连接名称,"描述"填的就是用户对公开连接的简述。
 
 ## 加入连接:
 ### 在左侧的菜单栏里找到"列表"并点击,可以看到这个画面
-![](file:///C:/Users/Administrator/Desktop/2.png)
+![](http://m.qpic.cn/psc?/V50Iq4Dh0q5FWa2Rq7410hJDNT03pBB9/ruAMsa53pVQWN7FLK88i5gd*bXH7J28pZtChk2sBxY5WVy7pJh02sSAjnWBLMZVAuTyGMmbk7VrQLlK6axSCote7S7t02hplorWKXrj5fmc!/b&bo=YwR4AgAAAAADR38!&rf=viewer_4)
 当把连接公开后显示的样子就像图中的一样。选中想要加入的连接单击,弹出以下窗口
-![](file:///C:/Users/Administrator/Desktop/3.png)
+![](http://m.qpic.cn/psc?/V50Iq4Dh0q5FWa2Rq7410hJDNT03pBB9/ruAMsa53pVQWN7FLK88i5gd*bXH7J28pZtChk2sBxY5aXxpWKULTtzJzUtx8Z0v1M09Ci6HnmSby1TvPTS7IigSaIw.2cEQqHzh6ECKC1Ow!/b&bo=YQR3AgAAAAADNwI!&rf=viewer_4)
 这个是进一步确认是否加入所点击的连接,如果点击”确定”后弹出”连接成功”说明已经连接上了
 在游戏中使用IP+端口来对接,默认是127.0.0.1:26150
 ### 当列表中有非常多的连接时如何快速找到想要的连接呢?
@@ -23,7 +23,7 @@ XWMS Online是一款完全免费的游戏联机平台、操作简单。可自定
 输入关键字眼的时候点击蓝色按钮或按下键盘上的Enter键 程序会自动筛选有关的连接。
 ### 问题又来了,我不公开连接,我的朋友该什么加入?
 这个要在左侧的菜单栏里找到"终端"并点击,可以看到这个画面
-![](file:///C:/Users/Administrator/Desktop/4.png)
+![](http://m.qpic.cn/psc?/V50Iq4Dh0q5FWa2Rq7410hJDNT03pBB9/ruAMsa53pVQWN7FLK88i5gd*bXH7J28pZtChk2sBxY6I*hGawrp9Yu6fNKsM*fRJCIUbMU0oB.vxGfX*wxicM8rNu7RVSaRr*KR2m30KFe0!/b&bo=tgSmAgAAAAADR3Q!&rf=viewer_4)
 映入眼帘的就是连接码,点下一旁的复制按钮,再粘贴发给朋友,朋友收到连接码后可以在"列表"里的搜索框中输入,点击那个蓝色按钮或按下键盘上的Enter键即可加入连接。
 
 ## 实时监听连接运作
